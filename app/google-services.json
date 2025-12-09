@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "151882278262",
+    "project_id": "todolist-4bb60",
+    "storage_bucket": "todolist-4bb60.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:151882278262:android:9b80887ea14b6c197dc657",
+        "android_client_info": {
+          "package_name": "com.fhrurrosi.todolist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKuAW2z5lraaBSNmiAx1_pcyN0PchggF8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
